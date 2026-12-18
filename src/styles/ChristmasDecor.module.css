@@ -1,0 +1,129 @@
+.decorRoot {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+/* Guirnalda de luces cálidas bajo la barra de navegación */
+.fairyLights {
+  position: absolute;
+  top: 82px;
+  left: 0;
+  right: 0;
+  height: 44px;
+}
+
+.lightsSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.bulbsLayer {
+  position: absolute;
+  inset: 0;
+}
+
+.bulb {
+  position: absolute;
+  width: 9px;
+  height: 13px;
+  border-radius: 50% 50% 45% 45%;
+  transform: translate(-50%, 1px);
+  animation: softTwinkle 2.5s infinite ease-in-out;
+}
+
+.bulb::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 4px;
+  border-radius: 1px;
+  background: #1a1a1a;
+}
+
+.bulbWarm {
+  background: radial-gradient(circle at 40% 35%, #ffffff 0%, #fff3b0 55%, #f5d061 100%);
+  box-shadow: 0 0 10px rgba(255, 243, 176, 0.75);
+}
+
+.bulbGold {
+  background: radial-gradient(circle at 40% 35%, #fff8d6 0%, #f5d061 60%, #e0a82e 100%);
+  box-shadow: 0 0 10px rgba(245, 208, 97, 0.75);
+}
+
+@keyframes softTwinkle {
+  0%,
+  100% {
+    opacity: 0.6;
+    box-shadow: 0 0 6px rgba(255, 243, 176, 0.4);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 14px rgba(255, 243, 176, 0.9);
+  }
+}
+
+/* Ramas de pino en las esquinas superiores */
+.pineCorner {
+  position: absolute;
+  top: 80px;
+  width: clamp(150px, 20vw, 270px);
+  opacity: 0.92;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+}
+
+.pineLeft {
+  left: -8px;
+}
+
+.pineRight {
+  right: -8px;
+  transform: scaleX(-1);
+}
+
+.pineSvg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 880px) {
+  .fairyLights {
+    top: 72px;
+    height: 36px;
+  }
+
+  .pineCorner {
+    top: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pineCorner {
+    width: 135px;
+    opacity: 0.68;
+  }
+
+  .bulb {
+    width: 7px;
+    height: 10px;
+  }
+
+  /* Ocultar algunas bombillas en móvil para mantener limpieza visual */
+  .bulb:nth-child(even) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bulb {
+    animation: none;
+    opacity: 0.85;
+  }
+}

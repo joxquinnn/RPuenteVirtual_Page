@@ -44,6 +44,7 @@
 
 .inner {
   position: relative;
+  z-index: 3;
   width: min(100% - 2.5rem, var(--container-width));
   margin: 0 auto;
   padding: 132px 0 calc(var(--player-bar-height) + 44px);
@@ -98,6 +99,23 @@
   font-size: clamp(4rem, 19vw, 14rem);
   margin-left: -0.06em;
   text-shadow: 0 26px 60px rgba(53, 10, 25, 0.55);
+}
+
+.letterPWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.santaHat {
+  position: absolute;
+  top: -0.34em;
+  left: -0.26em;
+  width: 0.68em;
+  height: auto;
+  transform: rotate(-15deg) scaleX(-1);
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.35));
+  pointer-events: none;
+  user-select: none;
 }
 
 .virtual {

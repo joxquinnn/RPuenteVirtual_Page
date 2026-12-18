@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none">
+  <!-- Sutil contorno blanco exterior para resaltar sobre el rojo del hero -->
+  <path
+    d="M18 70 C24 38, 52 14, 86 22 C96 24, 102 32, 103 40 C95 36, 86 38, 82 44 C78 52, 83 62, 86 70 Z"
+    fill="#9E0B22"
+    stroke="#FFFFFF"
+    stroke-width="4.5"
+    stroke-linejoin="round"
+  />
+  <!-- Sombra interna del gorro -->
+  <path
+    d="M24 68 C32 42, 54 22, 82 25 C65 30, 52 46, 48 68 Z"
+    fill="#7B0719"
+    opacity="0.55"
+  />
+  <!-- Banda blanca mullida del borde -->
+  <rect
+    x="11"
+    y="65"
+    width="80"
+    height="21"
+    rx="10.5"
+    fill="#FFFFFF"
+    stroke="#F1E8E8"
+    stroke-width="2"
+  />
+  <!-- Pompón blanco -->
+  <circle
+    cx="101"
+    cy="43"
+    r="12"
+    fill="#FFFFFF"
+    stroke="#F1E8E8"
+    stroke-width="2"
+  />
+</svg>
